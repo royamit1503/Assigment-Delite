@@ -1,0 +1,132 @@
+/* Home page main wrapper */
+.home {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(to right, #f8f9fa, #eef2f7);
+  min-height: 100vh;
+  width: 100%;
+  padding: 20px 0;
+  position: relative;
+}
+
+/* Logout button styling */
+.logout-btn {
+  position: fixed;
+  top: 20px;
+  right: 30px;
+  padding: 10px 20px;
+  background: linear-gradient(135deg, #e74c3c, #ff4b2b);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease-in-out;
+  z-index: 1000;
+}
+
+.logout-btn:hover {
+  background: linear-gradient(135deg, #c0392b, #d63031);
+  transform: scale(1.08) translateY(-2px);
+  box-shadow: 0px 6px 16px rgba(0, 0, 0, 0.25);
+}
+
+/* Section spacing */
+.home section {
+  margin: 40px 0;
+  width: 100%;
+  max-width: 1200px;
+  padding: 0 20px;
+}
+
+/* Hero section */
+.hero-section {
+  text-align: center;
+  padding: 60px 20px;
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.08);
+  margin-bottom: 50px;
+}
+
+.hero-section h1 {
+  font-size: 42px;
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+.hero-section p {
+  font-size: 18px;
+  margin-top: 15px;
+  color: #555;
+}
+
+/* Instructor section */
+.instructor-section {
+  background: #fdfdfd;
+  padding: 50px 20px;
+  border-radius: 15px;
+  box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.instructor-section h2 {
+  font-size: 30px;
+  margin-bottom: 20px;
+  color: #34495e;
+}
+
+/* Technologies section */
+.technologies-section {
+  background: #ffffff;
+  padding: 50px 20px;
+  border-radius: 15px;
+  box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.technologies-section h2 {
+  font-size: 30px;
+  margin-bottom: 20px;
+  color: #34495e;
+}
+
+/* Footer section */
+footer {
+  background: #2c3e50;
+  color: #fff;
+  text-align: center;
+  padding: 25px 20px;
+  border-radius: 12px;
+  margin-top: 30px;
+  width: 100%;
+}
+
+footer p {
+  font-size: 14px;
+  margin: 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .hero-section h1 {
+    font-size: 32px;
+  }
+
+  .hero-section p {
+    font-size: 16px;
+  }
+
+  .logout-btn {
+    font-size: 14px;
+    padding: 8px 16px;
+    top: 15px;
+    right: 20px;
+  }
+}
